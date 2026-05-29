@@ -1,0 +1,184 @@
+{
+	"textureWidth": 32,
+	"textureHeight": 32,
+	"textureSizes": {
+		"0": [
+			32,
+			32
+		]
+	},
+	"textures": {
+		"metal": "game:block/metal/plate/tinbronze"
+	},
+	"elements": [
+		{
+			"name": "handlebase0",
+			"from": [
+				7.29289,
+				0.60711,
+				7.3
+			],
+			"to": [
+				9.29289,
+				2.60711,
+				8.3
+			],
+			"rotationOrigin": [
+				9,
+				0.9,
+				8.05
+			],
+			"faces": {
+				"north": {
+					"texture": "#metal",
+					"uv": [
+						0,
+						0,
+						2,
+						2
+					],
+					"autoUv": false
+				},
+				"east": {
+					"texture": "#metal",
+					"uv": [
+						18,
+						10,
+						22,
+						14
+					],
+					"autoUv": false
+				},
+				"south": {
+					"texture": "#metal",
+					"uv": [
+						18,
+						18,
+						22,
+						22
+					],
+					"autoUv": false
+				},
+				"west": {
+					"texture": "#metal",
+					"uv": [
+						24,
+						10,
+						28,
+						14
+					],
+					"autoUv": false
+				},
+				"up": {
+					"texture": "#metal",
+					"uv": [
+						18,
+						14,
+						22,
+						18
+					],
+					"autoUv": false
+				},
+				"down": {
+					"texture": "#metal",
+					"uv": [
+						24,
+						14,
+						28,
+						18
+					],
+					"autoUv": false
+				}
+			},
+			"parent": null,
+			"rotationX": -90,
+			"rotationY": 0,
+			"rotationZ": 45,
+			"children": []
+		},
+		{
+			"name": "cube1",
+			"from": [
+				7,
+				0.4,
+				8.3
+			],
+			"to": [
+				13,
+				1.4,
+				9.3
+			],
+			"rotationOrigin": [
+				9,
+				0.9,
+				8.05
+			],
+			"faces": {
+				"north": {
+					"texture": "#metal",
+					"uv": [
+						20,
+						24,
+						32,
+						26
+					],
+					"autoUv": false
+				},
+				"east": {
+					"texture": "#metal",
+					"uv": [
+						17,
+						27,
+						19,
+						29
+					],
+					"autoUv": false
+				},
+				"south": {
+					"texture": "#metal",
+					"uv": [
+						20,
+						26,
+						32,
+						28
+					],
+					"autoUv": false
+				},
+				"west": {
+					"texture": "#metal",
+					"uv": [
+						17,
+						24,
+						19,
+						26
+					],
+					"autoUv": false
+				},
+				"up": {
+					"texture": "#metal",
+					"uv": [
+						20,
+						28,
+						32,
+						30
+					],
+					"autoUv": false
+				},
+				"down": {
+					"texture": "#metal",
+					"uv": [
+						20,
+						30,
+						32,
+						32
+					],
+					"autoUv": false
+				}
+			},
+			"parent": null,
+			"rotationX": -90,
+			"children": []
+		}
+	],
+	"animations": []
+}

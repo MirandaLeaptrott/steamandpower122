@@ -1,0 +1,104 @@
+{
+    "code": "pipe",
+    "class": "Pipe",
+    "blockmaterial": "metal",
+    "entityClass": "BEPipe",
+    "behaviors": [
+        {
+            "name": "BBRotationSystem"
+        }
+    ],
+    "entityBehaviors": [
+        {
+            "name": "BEBRotationSystem"
+        },
+        {
+            "name": "LiquidSystem",
+            "properties": {
+                "volume": 0
+            }
+        }
+    ],
+    "variantgroups": [
+        {
+            "code": "type",
+            "states": [
+                "straight",
+                "corner",
+                "3wayt"
+            ]
+        },
+        {
+            "code": "metal",
+            "loadFromProperties": "block/metal"
+        }
+    ],
+    "allowedVariants": [
+        "pipe-*-copper",
+        "pipe-*-tinbronze",
+        "pipe-*-iron",
+        "pipe-*-steel"
+    ],
+    "texturesByType": {
+        "pipe-*": {
+            "metal": {
+                "base": "game:block/metal/plate/{metal}",
+                "blendedOverlays": [
+                    {
+                        "base": "block/pipe-straight-overlay",
+                        "blendMode": "Darken"
+                    }
+                ]
+            }
+        }
+    },
+    "attributes": {
+        "handbook": {
+          "groupBy": [ "pipe-*" ]
+        }
+    },
+    "attributesByType": {
+        "pipe-straight-*": {
+            "connectFaces": [
+                "e",
+                "w"
+            ]
+        },
+        "pipe-corner-*": {
+            "connectFaces": [
+                "w",
+                "u"
+            ]
+        },
+        "pipe-3wayt-*": {
+            "connectFaces": [
+                "u",
+                "e",
+                "w"
+            ]
+        }
+    },
+    "creativeinventory": {
+        "general": [
+            "*"
+        ],
+        "steamandpower": [
+            "*"
+        ]
+    },
+    "shape": {
+        "base": "block/pipe/{type}"
+    },
+    "sidesolid": {
+        "all": false
+    },
+    "sideopaque": {
+        "all": false
+    },
+    "sounds": {
+        "place": "game:block/chute",
+        "break": "game:block/chute",
+        "hit": "game:block/chute",
+        "walk": "game:walk/stone"
+    }
+}

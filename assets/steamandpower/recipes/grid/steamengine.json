@@ -1,0 +1,99 @@
+[
+    {
+        "ingredientPattern": "_T_,ART,_T_",
+        "ingredients": {
+            "T": {
+                "type": "item",
+                "code": "game:metalplate-*",
+                "name": "metal",
+                "allowedVariants": [
+                    "copper",
+                    "tinbronze",
+                    "iron",
+                    "steel"
+                ]
+            },
+            "R": {
+                "type": "block",
+                "code": "game:windmillrotor-wood-north"
+            },
+            "A": {
+                "type": "item",
+                "code": "steamenginearm-*",
+                "name": "metal"
+            }
+        },
+        "width": 3,
+        "height": 3,
+        "output": {
+            "type": "block",
+            "code": "steamenginewheal-{metal}-north"
+        }
+    },
+    {
+        "ingredientPattern": "THI,RFP,TW_",
+        "ingredients": {
+            "T": {
+                "type": "item",
+                "code": "game:metalplate-*",
+                "name": "metal",
+                "allowedVariants": [
+                    "copper",
+                    "tinbronze",
+                    "iron",
+                    "steel"
+                ]
+            },
+            "P": {
+                "type": "item",
+                "code": "steamenginepiston-*",
+                "name": "metal",
+                "allowedVariants": [
+                    "copper",
+                    "tinbronze",
+                    "iron",
+                    "steel"
+                ]
+            },
+            "R": {
+                "type": "item",
+                "code": "game:gear-rusty",
+                "quantity": 3
+            },
+            "H": {
+                "type": "item",
+                "code": "game:hammer-*",
+                "isTool": true,
+                "toolDurabilityCost": 1
+            },
+            "I": {
+                "type": "item",
+                "code": "rivet-*",
+                "quantity": 2,
+                "name": "metal",
+                "allowedVariants": [
+                    "copper",
+                    "tinbronze",
+                    "iron",
+                    "steel"
+                ]
+            },
+            "W": {
+                "type": "item",
+                "code": "gaswrench-*",
+                "isTool": true,
+                "toolDurabilityCost": 1
+            },
+            "F": {
+                "type": "item",
+                "code": "game:fat"
+            }
+        },
+        "width": 3,
+        "height": 3,
+        "output": {
+            "type": "block",
+            "code": "steamengine-{metal}-north"
+        }
+    }
+]

@@ -1,0 +1,67 @@
+{
+    "code": "waterloader",
+    "class": "WaterLoader",
+    "blockmaterial": "metal",
+    "entityClass": "BEWaterLoader",
+    "entityBehaviors": [
+        {
+            "name": "LiquidSystem",
+            "properties": {
+                "volume": 0
+            }
+        }
+    ],
+    "attributes": {
+        "connectFaces": [
+            "d"
+        ],
+        "handbook": {
+            "groupBy": [ "waterloader-*" ]
+        }
+    },
+    "creativeinventory": {
+        "general": [
+            "*"
+        ],
+        "steamandpower": [
+            "*"
+        ]
+    },
+    "variantgroups": [
+        {
+            "code": "metal",
+            "loadFromProperties": "block/metal"
+        }
+    ],
+    "allowedVariants": [
+        "waterloader-copper",
+        "waterloader-tinbronze",
+        "waterloader-iron",
+        "waterloader-steel"
+    ],
+    "shape": {
+        "base": "block/water-loader"
+    },
+    "texturesByType": {
+        "waterloader-*": {
+            "metal": {
+                "base": "game:block/metal/tarnished/{metal}"
+            },
+            "metalsheat": {
+                "base": "game:block/metal/sheet/{metal}1"
+            }
+        }
+    },
+    "sidesolid": {
+        "all": false
+    },
+    "sideopaque": {
+        "all": false
+    },
+    "sounds": {
+        "place": "game:block/chute",
+        "break": "game:block/chute",
+        "hit": "game:block/chute",
+        "walk": "game:walk/stone"
+    }
+}

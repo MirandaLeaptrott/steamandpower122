@@ -1,0 +1,105 @@
+{
+    "code": "steamengine",
+    "blockmaterial": "metal",
+    "class": "SteamEngine",
+    "entityClass": "BESteamEngine",
+    "behaviors": [
+        {
+            "name": "HorizontalOrientable"
+        }
+    ],
+    "entityBehaviors": [
+        {
+            "name": "LiquidSystem",
+            "properties": {
+                "volume": 0
+            }
+        }
+    ],
+    "attributes": {
+        "connectFacesByType": {
+            "*-north": [
+                "n"
+            ],
+            "*-west": [
+                "w"
+            ],
+            "*-east": [
+                "e"
+            ],
+            "*-south": [
+                "s"
+            ]
+        },
+        "handbook": {
+            "groupBy": [ "steamengine-*" ]
+        }
+    },
+    "creativeinventory": {
+        "general": [
+            "*-north"
+        ],
+        "steamandpower": [
+            "*-north"
+        ]
+    },
+    "variantgroups": [
+        {
+            "code": "metal",
+            "loadFromProperties": "block/metal"
+        },
+        {
+            "code": "side",
+            "loadFromProperties": "abstract/horizontalorientation"
+        }
+    ],
+    "allowedVariants": [
+        "steamengine-copper-*",
+        "steamengine-tinbronze-*",
+        "steamengine-iron-*",
+        "steamengine-steel-*"
+    ],
+    "texturesByType": {
+        "steamengine-*": {
+            "metal": {
+                "base": "game:block/metal/sheet/{metal}1",
+                "blendedOverlays": [
+                    {
+                        "base": "block/steam-engine",
+                        "blendMode": "Darken"
+                    }
+                ]
+            }
+        }
+    },
+    "shapebytype": {
+        "*-north": {
+            "base": "block/steam-engine",
+            "rotateY": 270
+        },
+        "*-east": {
+            "base": "block/steam-engine",
+            "rotateY": 180
+        },
+        "*-south": {
+            "base": "block/steam-engine",
+            "rotateY": 90
+        },
+        "*-west": {
+            "base": "block/steam-engine",
+            "rotateY": 0
+        }
+    },
+    "sidesolid": {
+        "all": false
+    },
+    "sideopaque": {
+        "all": false
+    },
+    "sounds": {
+        "place": "game:block/chute",
+        "break": "game:block/chute",
+        "hit": "game:block/chute",
+        "walk": "game:walk/stone"
+    }
+}

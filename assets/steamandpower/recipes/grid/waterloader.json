@@ -1,0 +1,51 @@
+{
+    "ingredientPattern": "IH_,TMW",
+    "ingredients": {
+        "T": {
+            "type": "item",
+            "code": "game:metalplate-*",
+            "name": "metal",
+            "allowedVariants": [
+                "copper",
+                "tinbronze",
+                "iron",
+                "steel"
+            ]
+        },
+        "H": {
+            "type": "item",
+            "code": "game:hammer-*",
+            "isTool": true,
+            "toolDurabilityCost": 1
+        },
+        "I": {
+            "type": "item",
+            "code": "rivet-*",
+            "quantity": 2,
+            "name": "metal",
+            "allowedVariants": [
+                "copper",
+                "tinbronze",
+                "iron",
+                "steel"
+            ]
+        },
+        "M": {
+            "type": "item",
+            "code": "game:metalnailsandstrips-*",
+            "quantity": 2
+        },
+        "W": {
+            "type": "item",
+            "code": "gaswrench-*",
+            "isTool": true,
+            "toolDurabilityCost": 1
+        }
+    },
+    "width": 3,
+    "height": 2,
+    "output": {
+        "type": "block",
+        "code": "waterloader-{metal}"
+    }
+}

@@ -1,0 +1,144 @@
+[
+    {
+        "ingredientPattern": "TR,_H",
+        "ingredients": {
+            "T": {
+                "type": "item",
+                "code": "game:metalplate-*",
+                "name": "metal",
+                "allowedVariants": [
+                    "copper",
+                    "tinbronze",
+                    "iron",
+                    "steel"
+                ]
+            },
+            "R": {
+                "type": "item",
+                "code": "rivet-*",
+                "quantity": 2,
+                "name": "metal",
+                "allowedVariants": [
+                    "copper",
+                    "tinbronze",
+                    "iron",
+                    "steel"
+                ]
+            },
+            "H": {
+                "type": "item",
+                "code": "game:hammer-*",
+                "isTool": true,
+                "toolDurabilityCost": 1
+            }
+        },
+        "width": 2,
+        "height": 2,
+        "output": {
+            "type": "block",
+            "code": "pipe-straight-{metal}"
+        }
+    },
+    {
+        "ingredientPattern": "TH",
+        "ingredients": {
+            "T": {
+                "type": "block",
+                "code": "pipe-straight-*",
+                "name": "metal"
+            },
+            "H": {
+                "type": "item",
+                "code": "game:hammer-*",
+                "isTool": true,
+                "toolDurabilityCost": 1
+            }
+        },
+        "width": 2,
+        "height": 1,
+        "output": {
+            "type": "block",
+            "code": "pipe-corner-{metal}"
+        }
+    },
+    {
+        "ingredientPattern": "PHR,PS_",
+        "ingredients": {
+            "P": {
+                "type": "block",
+                "code": "pipe-straight-*",
+                "name": "metal"
+            },
+            "S": {
+                "type": "item",
+                "code": "game:saw-*",
+                "isTool": true,
+                "toolDurabilityCost": 1
+            },
+            "H": {
+                "type": "item",
+                "code": "game:hammer-*",
+                "isTool": true,
+                "toolDurabilityCost": 1
+            },
+            "R": {
+                "type": "item",
+                "code": "rivet-*",
+                "quantity": 1,
+                "name": "metal",
+                "allowedVariants": [
+                    "copper",
+                    "tinbronze",
+                    "iron",
+                    "steel"
+                ]
+            }
+        },
+        "width": 3,
+        "height": 2,
+        "output": {
+            "type": "block",
+            "code": "pipe-3wayt-{metal}"
+        }
+    },
+    {
+        "ingredientPattern": "HM,PR",
+        "ingredients": {
+            "P": {
+                "type": "block",
+                "code": "pipe-straight-*",
+                "name": "metal"
+            },
+            "H": {
+                "type": "item",
+                "code": "flow-handle-*",
+                "quantity": 1,
+                "name": "metal"
+            },
+            "M": {
+                "type": "item",
+                "code": "game:hammer-*",
+                "isTool": true,
+                "toolDurabilityCost": 1
+            },
+            "R": {
+                "type": "item",
+                "code": "rivet-*",
+                "quantity": 1,
+                "name": "metal",
+                "allowedVariants": [
+                    "copper",
+                    "tinbronze",
+                    "iron",
+                    "steel"
+                ]
+            }
+        },
+        "width": 2,
+        "height": 2,
+        "output": {
+            "type": "block",
+            "code": "pipeflow-straight-{metal}-open"
+        }
+    }
+]

@@ -1,0 +1,349 @@
+{
+	"textureWidth": 32,
+	"textureHeight": 32,
+	"textureSizes": {
+		"0": [
+			32,
+			32
+		]
+	},
+	"textures": {
+		"metal": "game:block/metal/plate/tinbronze"
+	},
+	"elements": [
+		{
+			"name": "pipe0",
+			"from": [
+				0,
+				6,
+				6
+			],
+			"to": [
+				16,
+				10,
+				10
+			],
+			"rotationOrigin": [
+				8,
+				8,
+				9
+			],
+			"faces": {
+				"north": {
+					"texture": "#metal",
+					"uv": [
+						0,
+						0,
+						8,
+						32
+					],
+					"autoUv": false,
+					"rotation": 90
+				},
+				"east": {
+					"texture": "#metal",
+					"uv": [
+						9,
+						1,
+						17,
+						9
+					],
+					"autoUv": false
+				},
+				"south": {
+					"texture": "#metal",
+					"uv": [
+						0,
+						0,
+						8,
+						32
+					],
+					"autoUv": false,
+					"rotation": 90
+				},
+				"west": {
+					"texture": "#metal",
+					"uv": [
+						9,
+						1,
+						17,
+						9
+					],
+					"autoUv": false
+				},
+				"up": {
+					"texture": "#metal",
+					"uv": [
+						0,
+						0,
+						8,
+						32
+					],
+					"autoUv": false,
+					"rotation": 90
+				},
+				"down": {
+					"texture": "#metal",
+					"uv": [
+						0,
+						0,
+						8,
+						32
+					],
+					"autoUv": false,
+					"rotation": 90
+				}
+			},
+			"parent": null,
+			"children": []
+		},
+		{
+			"name": "ventbase1",
+			"from": [
+				5.5,
+				5.5,
+				5.5
+			],
+			"to": [
+				10.5,
+				10.5,
+				10.5
+			],
+			"rotationOrigin": [
+				8,
+				0,
+				8
+			],
+			"faces": {
+				"north": {
+					"texture": "#metal",
+					"uv": [
+						18,
+						10,
+						25,
+						20
+					],
+					"autoUv": false
+				},
+				"east": {
+					"texture": "#metal",
+					"uv": [
+						8,
+						10,
+						18,
+						20
+					],
+					"autoUv": false
+				},
+				"south": {
+					"texture": "#metal",
+					"uv": [
+						18,
+						10,
+						25,
+						20
+					],
+					"autoUv": false
+				},
+				"west": {
+					"texture": "#metal",
+					"uv": [
+						8,
+						10,
+						18,
+						20
+					],
+					"autoUv": false
+				},
+				"up": {
+					"texture": "#metal",
+					"uv": [
+						18,
+						10,
+						25,
+						20
+					],
+					"autoUv": false
+				},
+				"down": {
+					"texture": "#metal",
+					"uv": [
+						18,
+						10,
+						25,
+						20
+					],
+					"autoUv": false
+				}
+			},
+			"parent": null,
+			"children": []
+		},
+		{
+			"name": "handlebase2",
+			"from": [
+				7,
+				7,
+				10
+			],
+			"to": [
+				9,
+				9,
+				12
+			],
+			"rotationOrigin": [
+				8,
+				8,
+				11
+			],
+			"faces": {
+				"north": {
+					"texture": "#metal",
+					"uv": [
+						0,
+						0,
+						2,
+						2
+					],
+					"autoUv": false
+				},
+				"east": {
+					"texture": "#metal",
+					"uv": [
+						18,
+						10,
+						22,
+						14
+					],
+					"autoUv": false
+				},
+				"south": {
+					"texture": "#metal",
+					"uv": [
+						18,
+						18,
+						22,
+						22
+					],
+					"autoUv": false
+				},
+				"west": {
+					"texture": "#metal",
+					"uv": [
+						24,
+						10,
+						28,
+						14
+					],
+					"autoUv": false
+				},
+				"up": {
+					"texture": "#metal",
+					"uv": [
+						18,
+						14,
+						22,
+						18
+					],
+					"autoUv": false
+				},
+				"down": {
+					"texture": "#metal",
+					"uv": [
+						24,
+						14,
+						28,
+						18
+					],
+					"autoUv": false
+				}
+			},
+			"parent": null,
+			"rotationZ": 45,
+			"children": []
+		},
+		{
+			"name": "cube3",
+			"from": [
+				7,
+				7.5,
+				12
+			],
+			"to": [
+				13,
+				8.5,
+				13
+			],
+			"rotationOrigin": [
+				8,
+				0,
+				8
+			],
+			"faces": {
+				"north": {
+					"texture": "#metal",
+					"uv": [
+						20,
+						24,
+						32,
+						26
+					],
+					"autoUv": false
+				},
+				"east": {
+					"texture": "#metal",
+					"uv": [
+						17,
+						27,
+						19,
+						29
+					],
+					"autoUv": false
+				},
+				"south": {
+					"texture": "#metal",
+					"uv": [
+						20,
+						26,
+						32,
+						28
+					],
+					"autoUv": false
+				},
+				"west": {
+					"texture": "#metal",
+					"uv": [
+						17,
+						24,
+						19,
+						26
+					],
+					"autoUv": false
+				},
+				"up": {
+					"texture": "#metal",
+					"uv": [
+						20,
+						28,
+						32,
+						30
+					],
+					"autoUv": false
+				},
+				"down": {
+					"texture": "#metal",
+					"uv": [
+						20,
+						30,
+						32,
+						32
+					],
+					"autoUv": false
+				}
+			},
+			"parent": null,
+			"children": []
+		}
+	],
+	"animations": []
+}

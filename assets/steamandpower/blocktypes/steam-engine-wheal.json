@@ -1,0 +1,136 @@
+{
+    "code": "steamenginewheal",
+    "class": "BlockSteamEngineWheal",
+    "entityClass": "Generic",
+    "entityBehaviors": [
+        {
+            "name": "SteamEngineWheal"
+        }
+    ],
+    "behaviors": [
+        {
+            "name": "HorizontalOrientable"
+        }
+    ],
+    "attributes": {
+        "engineLeftFacingByType": {
+            "*-north": "west",
+            "*-west": "south",
+            "*-east": "north",
+            "*-south": "east"
+        },
+        "handbook": {
+          "groupBy": [ "steamenginewheal-*" ]
+        }
+    },
+    "variantgroups": [
+        {
+            "code": "metal",
+            "loadFromProperties": "block/metal"
+        },
+        {
+            "code": "side",
+            "loadFromProperties": "abstract/horizontalorientation"
+        }
+    ],
+    "allowedVariants": [
+        "steamenginewheal-copper-*",
+        "steamenginewheal-tinbronze-*",
+        "steamenginewheal-iron-*",
+        "steamenginewheal-steel-*"
+    ],
+    "texturesByType": {
+        "steamenginewheal-*": {
+            "metal": {
+                "base": "game:block/metal/plate/{metal}"
+            }
+        }
+    },
+    "creativeinventory": {
+        "general": [
+            "*-north"
+        ],
+        "steamandpower": [
+            "*-north"
+        ]
+    },
+    "shapebytype": {
+        "*-north": {
+			"base": "block/steam-engine-wheal/{metal}",
+            "rotateY": 90
+        },
+        "*-east": {
+			"base": "block/steam-engine-wheal/{metal}",
+            "rotateY": 0
+        },
+        "*-south": {
+			"base": "block/steam-engine-wheal/{metal}",
+            "rotateY": 270
+        },
+        "*-west": {
+			"base": "block/steam-engine-wheal/{metal}",
+            "rotateY": 180
+        }
+    },
+    "blockmaterial": "Wood",
+    "sidesolid": {
+        "all": false
+    },
+    "sideopaque": {
+        "all": false
+    },
+    "rainPermeable": true,
+    "resistance": 3.5,
+    "lightAbsorption": 0,
+    "maxStackSize": 4,
+    "guiTransform": {
+        "translation": {
+            "x": -6,
+            "y": -8,
+            "z": 0
+        },
+        "rotation": {
+            "x": -15,
+            "y": 140,
+            "z": -180
+        },
+        "origin": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "scale": 0.68
+    },
+    "tpHandTransform": {
+        "translation": {
+            "x": -1.2,
+            "y": -1,
+            "z": -1
+        },
+        "scale": 0.5
+    },
+    "groundTransform": {
+        "translation": {
+            "x": -0.08,
+            "y": 0.04,
+            "z": 0.2
+        },
+        "rotation": {
+            "x": -37,
+            "y": -44,
+            "z": 21
+        },
+        "origin": {
+            "x": 0.5,
+            "y": 0.5,
+            "z": 0.1
+        },
+        "scale": 2.9
+    },
+    "sounds": {
+        "place": "game:block/anvil3",
+        "walk": "game:walk/stone1",
+        "hit": "game:block/plate",
+        "break": "game:block/anvil3"
+    }
+}

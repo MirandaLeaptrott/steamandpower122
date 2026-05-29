@@ -1,0 +1,42 @@
+{
+    "ingredientPattern": "TR_,PFW",
+    "ingredients": {
+        "P": {
+            "type": "block",
+            "code": "pipeflow-straight-*-open",
+            "name": "metal"
+        },
+        "T": {
+            "type": "item",
+            "code": "game:ingot-*",
+            "name": "metal",
+            "allowedVariants": [
+                "copper",
+                "tinbronze",
+                "iron",
+                "steel"
+            ]
+        },
+        "R": {
+            "type": "item",
+            "code": "game:gear-rusty",
+            "quantity": 2
+        },
+        "F": {
+            "type": "item",
+            "code": "game:fat"
+        },
+        "W": {
+            "type": "item",
+            "code": "gaswrench-*",
+            "isTool": true,
+            "toolDurabilityCost": 1
+        }
+    },
+    "width": 3,
+    "height": 2,
+    "output": {
+        "type": "block",
+        "code": "safetyvalve-{metal}"
+    }
+}

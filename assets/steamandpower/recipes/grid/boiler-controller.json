@@ -1,0 +1,56 @@
+{
+    "ingredientPattern": "HC,RG,WT",
+    "ingredients": {
+        "T": {
+            "type": "item",
+            "code": "game:metalplate-*",
+            "name": "metal",
+            "allowedVariants": [
+                "copper",
+                "tinbronze",
+                "iron",
+                "steel"
+            ]
+        },
+        "W": {
+            "type": "item",
+            "code": "gaswrench-*",
+            "isTool": true,
+            "toolDurabilityCost": 1
+        },
+        "G": {
+            "type": "item",
+            "code": "game:gear-temporal",
+            "quantity": 1
+        },
+        "C": {
+            "type": "item",
+            "code": "game:clearquartz",
+            "quantity": 1
+        },
+        "R": {
+            "type": "item",
+            "code": "rivet-*",
+            "quantity": 6,
+            "name": "metal",
+            "allowedVariants": [
+                "copper",
+                "tinbronze",
+                "iron",
+                "steel"
+            ]
+        },
+        "H": {
+            "type": "item",
+            "code": "game:hammer-*",
+            "isTool": true,
+            "toolDurabilityCost": 1
+        }
+    },
+    "width": 2,
+    "height": 3,
+    "output": {
+        "type": "block",
+        "code": "boilercontroller-{metal}-north"
+    }
+}

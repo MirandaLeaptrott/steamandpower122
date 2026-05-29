@@ -1,0 +1,108 @@
+{
+    "code": "steamenginepiston",
+    "creativeinventory": {
+        "general": [
+            "*"
+        ],
+        "steamandpower": [
+            "*"
+        ]
+    },
+    "variantgroups": [
+        {
+            "code": "metal",
+            "loadFromProperties": "block/metal"
+        }
+    ],
+    "allowedVariants": [
+        "steamenginepiston-copper",
+        "steamenginepiston-tinbronze",
+        "steamenginepiston-iron",
+        "steamenginepiston-steel"
+    ],
+    "texturesByType": {
+        "steamenginepiston-*": {
+            "metal": {
+                "base": "game:block/metal/sheet/{metal}1"
+            }
+        }
+    },
+    "attributes": {
+        "handbook": {
+            "groupBy": [
+                "steamenginepiston-*"
+            ]
+        }
+    },
+    "shape": {
+        "base": "block/steam-engine-piston.json"
+    },
+    "sidesolid": {
+        "all": false
+    },
+    "sideopaque": {
+        "all": false
+    },
+    "guiTransform": {
+        "translation": {
+            "x": -5,
+            "y": -5,
+            "z": 0
+        },
+        "rotation": {
+            "x": -25,
+            "y": 23,
+            "z": 180
+        },
+        "origin": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "scale": 2.5
+    },
+    "fpHandTransform": {
+        "translation": {
+            "x": 0,
+            "y": 0,
+            "z": 0.2
+        },
+        "rotation": {
+            "x": 47,
+            "y": -80,
+            "z": 33
+        },
+        "scale": 1.61
+    },
+    "tpHandTransform": {
+        "translation": {
+            "x": -0.7,
+            "y": -0.5,
+            "z": -0.6
+        },
+        "rotation": {
+            "x": -4,
+            "y": 47,
+            "z": -17
+        },
+        "scale": 0.81
+    },
+    "groundTransform": {
+        "translation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "rotation": {
+            "x": 180,
+            "y": 33,
+            "z": -180
+        },
+        "origin": {
+            "x": 0.5,
+            "y": 0,
+            "z": 0.5
+        },
+        "scale": 4
+    }
+}

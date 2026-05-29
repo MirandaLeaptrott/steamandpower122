@@ -1,0 +1,29 @@
+{
+    "ingredient": {
+        "type": "item",
+        "code": "game:ingot-*",
+        "name": "metal",
+        "allowedVariants": [
+            "copper",
+            "tinbronze",
+            "iron",
+            "steel"
+        ]
+    },
+    "pattern": [
+        [
+            "_________#_",
+            "###########"
+        ],
+        [
+            "___________",
+            "###########"
+        ]
+    ],
+    "name": "Steam engine arm",
+    "code": "steamenginearm-{metal}",
+    "output": {
+        "type": "item",
+        "code": "steamenginearm-{metal}"
+    }
+}

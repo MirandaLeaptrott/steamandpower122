@@ -1,0 +1,12 @@
+[
+    {
+        "file": "game:blocktypes/groundstorage",
+        "op": "add",
+        "path": "/entityBehaviors",
+        "value": [
+            {
+                "name": "BEBGroundStorageHeatSource"
+            }
+        ]
+    }
+]

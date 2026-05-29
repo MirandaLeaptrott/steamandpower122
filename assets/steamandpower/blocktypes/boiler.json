@@ -1,0 +1,53 @@
+{
+  code: "boiler",
+  class: "boiler",
+  entityclass: "boilerEntity",
+  entityBehaviors: [
+    {
+      name: "LiquidSystem",
+      properties: {
+        volume: 0.05,
+        surfaceSize: 0.1357207704,
+      },
+    },
+  ],
+  blockmaterial: "Metal",
+  variantgroups: [{ code: "metal", loadFromProperties: "block/metal" }],
+  allowedVariants: [
+    "boiler-copper",
+    "boiler-tinbronze",
+    "boiler-iron",
+    "boiler-steel",
+  ],
+  lightAbsorption: 1,
+  creativeinventory: {
+    general: ["*"],
+    steamandpower: ["*"],
+  },
+  texturesByType: {
+    "boiler-*": {
+      all: {
+        base: "game:block/metal/sheet/{metal}1",
+        alternates: [
+          { base: "game:block/metal/sheet/{metal}2" },
+          { base: "game:block/metal/sheet/{metal}3" },
+          { base: "game:block/metal/sheet/{metal}4" },
+          { base: "game:block/metal/sheet/{metal}5" },
+        ],
+      },
+    },
+  },
+  attributes: {
+    liquidSystem: true,
+    connectFaces: ["n", "s", "w", "e", "u", "d"],
+    handbook: {
+      groupBy: ["boiler-*"],
+    },
+  },
+  sounds: {
+    place: "game:block/chute",
+    break: "game:block/chute",
+    hit: "game:block/chute",
+    walk: "game:walk/stone",
+  },
+}

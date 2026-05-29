@@ -1,0 +1,26 @@
+{
+    "ingredientPattern": "PS,W_",
+    "ingredients": {
+        "P": {
+            "type": "item",
+            "code": "gaswrenchparts-*",
+            "name": "metal"
+        },
+        "S": {
+            "type": "item",
+            "code": "game:saw-*",
+            "isTool": true,
+            "toolDurabilityCost": 1
+        },
+        "W": {
+            "type": "item",
+            "code": "game:plank-*"
+        }
+    },
+    "width": 2,
+    "height": 2,
+    "output": {
+        "type": "item",
+        "code": "gaswrench-{metal}"
+    }
+}

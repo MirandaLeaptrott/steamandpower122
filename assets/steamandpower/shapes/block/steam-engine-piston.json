@@ -1,0 +1,58 @@
+{
+	"editor": {
+		"allAngles": false,
+		"entityTextureMode": false
+	},
+	"textureWidth": 16,
+	"textureHeight": 16,
+	"textureSizes": {
+	},
+	"textures": {
+		"metal": "game:block/metal/sheet/tinbronze1"
+	},
+	"elements": [
+		{
+			"name": "Cube2",
+			"from": [ 0.0, 0.0, -2.0 ],
+			"to": [ 2.0, 2.0, 14.0 ],
+			"rotationOrigin": [ 0.0, -1.0, -17.0 ],
+			"faces": {
+				"north": { "texture": "#metal", "uv": [ 0.0, 0.0, 2.0, 2.0 ] },
+				"east": { "texture": "#metal", "uv": [ 0.0, 0.0, 16.0, 2.0 ] },
+				"south": { "texture": "#metal", "uv": [ 0.0, 0.0, 2.0, 2.0 ] },
+				"west": { "texture": "#metal", "uv": [ 0.0, 0.0, 16.0, 2.0 ] },
+				"up": { "texture": "#metal", "uv": [ 0.0, 0.0, 2.0, 16.0 ] },
+				"down": { "texture": "#metal", "uv": [ 0.0, 0.0, 2.0, 16.0 ] }
+			},
+			"children": [
+				{
+					"name": "Cube3",
+					"from": [ 0.0, 0.0, 16.0 ],
+					"to": [ 0.4, 2.0, 18.0 ],
+					"rotationOrigin": [ 0.0, 0.0, 16.0 ],
+					"faces": {
+						"north": { "texture": "#metal", "uv": [ 0.0, 0.0, 0.5, 2.0 ] },
+						"east": { "texture": "#metal", "uv": [ 0.0, 0.0, 2.0, 2.0 ] },
+						"south": { "texture": "#metal", "uv": [ 0.0, 0.0, 0.5, 2.0 ] },
+						"west": { "texture": "#metal", "uv": [ 0.0, 0.0, 2.0, 2.0 ] },
+						"up": { "texture": "#metal", "uv": [ 0.0, 0.0, 0.5, 2.0 ] },
+						"down": { "texture": "#metal", "uv": [ 0.0, 0.0, 0.5, 2.0 ] }
+					}
+				},
+				{
+					"name": "Cube4",
+					"from": [ 1.6, 0.0, 16.0 ],
+					"to": [ 2.0, 2.0, 18.0 ],
+					"rotationOrigin": [ 2.0, 0.0, 16.0 ],
+					"faces": {
+						"north": { "texture": "#metal", "uv": [ 0.0, 0.0, 0.5, 2.0 ] },
+						"east": { "texture": "#metal", "uv": [ 0.0, 0.0, 2.0, 2.0 ] },
+						"south": { "texture": "#metal", "uv": [ 0.0, 0.0, 0.5, 2.0 ] },
+						"west": { "texture": "#metal", "uv": [ 0.0, 0.0, 2.0, 2.0 ] },
+						"up": { "texture": "#metal", "uv": [ 0.0, 0.0, 0.5, 2.0 ] },
+						"down": { "texture": "#metal", "uv": [ 0.0, 0.0, 0.5, 2.0 ] }
+					}
+				}
+			]
+		}
+	]}

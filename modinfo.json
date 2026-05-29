@@ -1,0 +1,11 @@
+{
+  "type": "code",
+  "name": "SteamAndPower",
+  "modid": "steamandpower",
+  "description": "Add steam age content!",
+  "authors": [
+    "Atztek"
+  ],
+  "version": "1.7.2",
+  "website": ""
+}

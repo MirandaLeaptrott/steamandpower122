@@ -1,0 +1,187 @@
+{
+    "code": "gaswrench",
+    "class": "ItemGasWrench",
+    "storageFlags": 257,
+    "variantgroups": [
+        {
+            "code": "metal",
+            "states": [
+                "copper",
+                "tinbronze",
+                "bismuthbronze",
+                "blackbronze",
+                "gold",
+                "silver",
+                "iron",
+                "meteoriciron",
+                "steel"
+            ]
+        }
+    ],
+    "attributes": {
+        "toolrackTransform": {
+            "translation": {
+                "x": 0,
+                "y": 0.1,
+                "z": 0
+            },
+            "rotation": {
+                "x": 0,
+                "y": 1,
+                "z": -90
+            },
+            "scale": 1.5
+        },
+        "groundStorageTransform": {
+            "translation": {
+                "x": 0,
+                "y": -0.08,
+                "z": 0.35
+            },
+            "rotation": {
+                "x": 108,
+                "y": 89,
+                "z": -85
+            },
+            "scale": 0.88
+        },
+        "handbook": {
+          "groupBy": [ "gaswrench-*" ]
+        }
+    },
+    "behaviors": [
+        {
+            "name": "GroundStorable",
+            "properties": {
+                "layout": "WallHalves",
+                "wallOffY": 1,
+                "sprintKey": true,
+                "selectionBox": {
+                    "x1": 0,
+                    "y1": 0,
+                    "z1": 0,
+                    "x2": 1,
+                    "y2": 0.1,
+                    "z2": 1
+                },
+                "collisionBox": {
+                    "x1": 0,
+                    "y1": 0,
+                    "z1": 0,
+                    "x2": 0,
+                    "y2": 0,
+                    "z2": 0
+                }
+            }
+        }
+    ],
+    "damagedby": [
+        "blockbreaking",
+        "attacking"
+    ],
+    "heldTpHitAnimation": "smithing",
+    "shape": {
+        "base": "tool/gaswrench"
+    },
+    "textures": {
+        "metal": {
+            "base": "game:block/metal/plate/{metal}"
+        }
+    },
+    "tool": "wrench",
+    "tooltier": 3,
+    "durability": 1500,
+    "attackpower": 2,
+    "durabilityByType": {
+        "gaswrench-gold": 250,
+        "gaswrench-silver": 250,
+        "gaswrench-copper": 500,
+        "gaswrench-tinbronze": 750,
+        "gaswrench-bismuthbronze": 900,
+        "gaswrench-blackbronze": 1100,
+        "gaswrench-iron": 1800,
+        "gaswrench-meteoriciron": 2100,
+        "gaswrench-steel": 4500
+    },
+    "creativeinventory": {
+        "general": [
+            "*"
+        ],
+        "items": [
+            "*"
+        ],
+        "tools": [
+            "*"
+        ],
+        "steamandpower": [
+            "*"
+        ]
+    },
+    "fpHandTransform": {
+        "translation": {
+            "x": 0,
+            "y": 0.4,
+            "z": 0
+        },
+        "rotation": {
+            "x": -33,
+            "y": 6,
+            "z": 90
+        },
+        "origin": {
+            "x": 0.5,
+            "y": 0,
+            "z": 0.5
+        },
+        "scale": 2.75
+    },
+    "guiTransform": {
+        "translation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "rotation": {
+            "x": 128,
+            "y": 109,
+            "z": 67
+        },
+        "origin": {
+            "x": 0.5299,
+            "y": 0.55,
+            "z": 0.48
+        },
+        "scale": 2.6
+    },
+    "groundTransform": {
+        "translation": {
+            "x": 0,
+            "y": 0.04,
+            "z": 0
+        },
+        "rotation": {
+            "x": 15,
+            "y": 0,
+            "z": 89
+        },
+        "origin": {
+            "x": 0.5,
+            "y": 0,
+            "z": 0.5
+        },
+        "scale": 4.5
+    },
+    "tpHandTransform": {
+        "translation": {
+            "x": -1.23,
+            "y": -0.68,
+            "z": -0.7
+        },
+        "rotation": {
+            "x": 81,
+            "y": 0,
+            "z": -89
+        },
+        "scale": 0.7
+    }
+}

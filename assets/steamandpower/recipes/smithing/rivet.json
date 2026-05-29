@@ -1,0 +1,27 @@
+{
+    "ingredient": {
+        "type": "item",
+        "code": "game:ingot-*",
+        "name": "metal",
+        "allowedVariants":["copper", "tinbronze", "iron", "steel"],
+    },
+    "pattern": [
+        [
+            "#_#_#_#_#_#",
+            "___________",
+            "#_#_#_#_#_#",
+        ],
+        [
+            "#_#_#_#_#_#",
+            "___________",
+            "#_#_#_#_#_#",
+        ],
+    ],
+    "name": "Rivets x12",
+    "code": "rivet-{metal}",
+    "output": {
+        "type": "item",
+        "code": "rivet-{metal}",
+        "stacksize": 10
+    }
+}

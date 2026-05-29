@@ -1,0 +1,319 @@
+{
+    "editor": {},
+    "textureWidth": 32,
+    "textureHeight": 32,
+    "textureSizes": {
+        "material": [
+            32,
+            32
+        ]
+    },
+    "textures": {
+        "material": "game:block/metal/plate/blackbronze"
+    },
+    "elements": [
+        {
+            "name": "rivet",
+            "from": [
+                9,
+                0,
+                5
+            ],
+            "to": [
+                10,
+                1,
+                10
+            ],
+            "rotationOrigin": [
+                9.5,
+                0.5,
+                7.5
+            ],
+            "faces": {
+                "north": {
+                    "texture": "#material",
+                    "uv": [
+                        4,
+                        8,
+                        6,
+                        10
+                    ]
+                },
+                "east": {
+                    "texture": "#material",
+                    "uv": [
+                        4,
+                        2,
+                        14,
+                        4
+                    ]
+                },
+                "south": {
+                    "texture": "#material",
+                    "uv": [
+                        6,
+                        8,
+                        8,
+                        10
+                    ]
+                },
+                "west": {
+                    "texture": "#material",
+                    "uv": [
+                        4,
+                        0,
+                        14,
+                        2
+                    ]
+                },
+                "up": {
+                    "texture": "#material",
+                    "uv": [
+                        2,
+                        0,
+                        4,
+                        10
+                    ]
+                },
+                "down": {
+                    "texture": "#material",
+                    "uv": [
+                        0,
+                        0,
+                        2,
+                        10
+                    ]
+                }
+            },
+            "rotationY": 25
+        },
+        {
+            "name": "rivet",
+            "from": [
+                10,
+                0.9,
+                5
+            ],
+            "to": [
+                11,
+                1.9,
+                10
+            ],
+            "rotationOrigin": [
+                10.5,
+                1.4,
+                7.5
+            ],
+            "faces": {
+                "north": {
+                    "texture": "#material",
+                    "uv": [
+                        4,
+                        8,
+                        6,
+                        10
+                    ]
+                },
+                "east": {
+                    "texture": "#material",
+                    "uv": [
+                        4,
+                        2,
+                        14,
+                        4
+                    ]
+                },
+                "south": {
+                    "texture": "#material",
+                    "uv": [
+                        6,
+                        8,
+                        8,
+                        10
+                    ]
+                },
+                "west": {
+                    "texture": "#material",
+                    "uv": [
+                        4,
+                        0,
+                        14,
+                        2
+                    ]
+                },
+                "up": {
+                    "texture": "#material",
+                    "uv": [
+                        2,
+                        0,
+                        4,
+                        10
+                    ]
+                },
+                "down": {
+                    "texture": "#material",
+                    "uv": [
+                        0,
+                        0,
+                        2,
+                        10
+                    ]
+                }
+            },
+            "rotationX": -34.11397,
+            "rotationY": -52.42246,
+            "rotationZ": -28.22975
+        },
+        {
+            "name": "rivet",
+            "from": [
+                7.25,
+                0.65,
+                5.2
+            ],
+            "to": [
+                8.25,
+                1.65,
+                10.2
+            ],
+            "rotationOrigin": [
+                7.75,
+                1.15,
+                7.7
+            ],
+            "faces": {
+                "north": {
+                    "texture": "#material",
+                    "uv": [
+                        4,
+                        8,
+                        6,
+                        10
+                    ]
+                },
+                "east": {
+                    "texture": "#material",
+                    "uv": [
+                        4,
+                        2,
+                        14,
+                        4
+                    ]
+                },
+                "south": {
+                    "texture": "#material",
+                    "uv": [
+                        6,
+                        8,
+                        8,
+                        10
+                    ]
+                },
+                "west": {
+                    "texture": "#material",
+                    "uv": [
+                        4,
+                        0,
+                        14,
+                        2
+                    ]
+                },
+                "up": {
+                    "texture": "#material",
+                    "uv": [
+                        2,
+                        0,
+                        4,
+                        10
+                    ]
+                },
+                "down": {
+                    "texture": "#material",
+                    "uv": [
+                        0,
+                        0,
+                        2,
+                        10
+                    ]
+                }
+            },
+            "rotationX": 14.5
+        },
+        {
+            "name": "rivet",
+            "from": [
+                6.1,
+                0,
+                4
+            ],
+            "to": [
+                7.1,
+                1,
+                9
+            ],
+            "rotationOrigin": [
+                6.6,
+                0.5,
+                6.5
+            ],
+            "faces": {
+                "north": {
+                    "texture": "#material",
+                    "uv": [
+                        4,
+                        8,
+                        6,
+                        10
+                    ]
+                },
+                "east": {
+                    "texture": "#material",
+                    "uv": [
+                        4,
+                        2,
+                        14,
+                        4
+                    ]
+                },
+                "south": {
+                    "texture": "#material",
+                    "uv": [
+                        6,
+                        8,
+                        8,
+                        10
+                    ]
+                },
+                "west": {
+                    "texture": "#material",
+                    "uv": [
+                        4,
+                        0,
+                        14,
+                        2
+                    ]
+                },
+                "up": {
+                    "texture": "#material",
+                    "uv": [
+                        2,
+                        0,
+                        4,
+                        10
+                    ]
+                },
+                "down": {
+                    "texture": "#material",
+                    "uv": [
+                        0,
+                        0,
+                        2,
+                        10
+                    ]
+                }
+            },
+            "rotationY": -30
+        }
+    ],
+    "animations": []
+}

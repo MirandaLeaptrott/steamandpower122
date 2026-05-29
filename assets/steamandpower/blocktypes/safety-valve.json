@@ -1,0 +1,69 @@
+{
+    "code": "safetyvalve",
+    "blockmaterial": "metal",
+    "entityClass": "BESafetyValve",
+    "entityBehaviors": [
+        {
+            "name": "LiquidSystem",
+            "properties": {
+                "volume": 0
+            }
+        }
+    ],
+    "attributes": {
+        "connectFaces": [
+            "d"
+        ],
+        "handbook": {
+          "groupBy": [ "safetyvalve-*" ]
+        }
+    },
+    "creativeinventory": {
+        "general": [
+            "*"
+        ],
+        "steamandpower": [
+            "*"
+        ]
+    },
+    "variantgroups": [
+        {
+            "code": "metal",
+            "loadFromProperties": "block/metal"
+        }
+    ],
+    "allowedVariants": [
+        "safetyvalve-copper",
+        "safetyvalve-tinbronze",
+        "safetyvalve-iron",
+        "safetyvalve-steel"
+    ],
+    "texturesByType": {
+        "safetyvalve-*": {
+            "metal": {
+                "base": "game:block/metal/plate/{metal}",
+                "blendedOverlays": [
+                    {
+                        "base": "block/pipe-straight-overlay",
+                        "blendMode": "Darken"
+                    }
+                ]
+            }
+        }
+    },
+    "shape": {
+        "base": "block/safety-valves"
+    },
+    "sidesolid": {
+        "all": false
+    },
+    "sideopaque": {
+        "all": false
+    },
+    "sounds": {
+        "place": "game:block/chute",
+        "break": "game:block/chute",
+        "hit": "game:block/chute",
+        "walk": "game:walk/stone"
+    }
+}

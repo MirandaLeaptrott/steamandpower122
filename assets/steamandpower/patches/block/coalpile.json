@@ -1,0 +1,12 @@
+[
+    {
+        "file": "game:blocktypes/coalpile",
+        "op": "add",
+        "path": "/entityBehaviors",
+        "value": [
+            {
+                "name": "BEBCoalPileHeatSource"
+            }
+        ]
+    }
+]

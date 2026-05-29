@@ -1,0 +1,33 @@
+{
+    "ingredient": {
+        "type": "item",
+        "code": "game:ingot-*",
+        "name": "metal",
+        "allowedVariants": [
+            "copper",
+            "tinbronze",
+            "iron",
+            "steel"
+        ]
+    },
+    "pattern": [
+        [
+            "_______####",
+            "_______####",
+            "________##_",
+            "###########"
+        ],
+        [
+            "_______####",
+            "_______####",
+            "________##_",
+            "___________"
+        ]
+    ],
+    "name": "Pipe flow control handle",
+    "code": "flow-handle-{metal}",
+    "output": {
+        "type": "item",
+        "code": "flow-handle-{metal}"
+    }
+}

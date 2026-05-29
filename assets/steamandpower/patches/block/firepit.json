@@ -1,0 +1,12 @@
+[
+    {
+        "file": "game:blocktypes/wood/firepit",
+        "op": "add",
+        "path": "/entityBehaviors",
+        "value": [
+            {
+                "name": "BEBFirePitHeatSource"
+            }
+        ]
+    }
+]

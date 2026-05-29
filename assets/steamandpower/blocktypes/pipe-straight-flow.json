@@ -1,0 +1,92 @@
+{
+    "code": "pipeflow",
+    "blockmaterial": "metal",
+    "class": "FlowPipe",
+    "entityClass": "BEFlowControlPipe",
+    "behaviors": [
+        {
+            "name": "BBRotationSystem"
+        }
+    ],
+    "entityBehaviors": [
+        {
+            "name": "BEBRotationSystem"
+        },
+        {
+            "name": "LiquidSystem",
+            "properties": {
+                "volume": 0
+            }
+        }
+    ],
+    "attributes": {
+        "connectFaces": [
+            "e",
+            "w"
+        ],
+        "handbook": {
+          "groupBy": [ "pipe-*" ]
+        }
+    },
+    "creativeinventory": {
+        "general": [
+            "*-open"
+        ],
+        "steamandpower": [
+            "*-open"
+        ]
+    },
+    "variantgroups": [
+        {
+            "code": "type",
+            "states": [
+                "straight"
+            ]
+        },
+        {
+            "code": "metal",
+            "loadFromProperties": "block/metal"
+        },
+        {
+            "code": "state",
+            "states": [
+                "close",
+                "open"
+            ]
+        }
+    ],
+     "allowedVariants": [
+        "pipeflow-*-copper-*",
+        "pipeflow-*-tinbronze-*",
+        "pipeflow-*-iron-*",
+        "pipeflow-*-steel-*"
+    ],
+    "texturesByType": {
+        "pipeflow-*": {
+            "metal": {
+                "base": "game:block/metal/plate/{metal}",
+                "blendedOverlays": [
+                    {
+                        "base": "block/pipe-straight-overlay",
+                        "blendMode": "Darken"
+                    }
+                ]
+            }
+        }
+    },
+    "shape": {
+        "base": "block/pipe/{type}-flow-{state}"
+    },
+    "sidesolid": {
+        "all": false
+    },
+    "sideopaque": {
+        "all": false
+    },
+    "sounds": {
+        "place": "game:block/chute",
+        "break": "game:block/chute",
+        "hit": "game:block/chute",
+        "walk": "game:walk/stone"
+    }
+}
